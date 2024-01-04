@@ -54,6 +54,7 @@ If you don't know anything of this. Better [Learn by yourself](https://www.types
 
 #### boolean
 The most basic datatype is the simple true/false value, which JavaScript and TypeScript call a `boolean` value.
+
 <pre class="shiki light-plus twoslash lsp" style="background-color: #FFFFFF; color: #000000"></div><div class='code-container'><code><div class='line'><span style="color: #0000FF">let</span><span style="color: #000000"> </span><span style="color: #001080"><data-lsp lsp='let is_done: boolean' >is_done</data-lsp></span><span style="color: #000000">: </span><span style="color: #1C6277">boolean</span><span style="color: #000000"> = </span><span style="color: #0000FF">false</span><span style="color: #000000">;</span></div></code><a class='playground-link' href='https://www.typescriptlang.org/play/#code/DYUwLgBAlgzgIgewHYgFwQEYIaAhkiAXggDNdgYQBuIA'></a></pre>
 
 #### number
